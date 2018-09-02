@@ -1,2 +1,2 @@
-## Autor: Nemanja Tasic
+## Nemanja Tasic
 ### Tehnicki fakultet "Mihajlo Pupin" Zrenjanin
